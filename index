@@ -1,1 +1,176 @@
-h
+
+# 🌿 Agro Forte, Futuro Sustentável
+
+Bem-vindo ao projeto **Agro Forte, Futuro Sustentável**! Este repositório é dedicado a explorar e desenvolver soluções tecnológicas que promovam o equilíbrio entre a alta produção agrícola e a conservação do meio ambiente.
+
+## 🎯 Nossa Missão
+Acreditamos que o futuro do agronegócio depende da tecnologia sustentável. Nosso objetivo é fornecer ferramentas de código aberto que ajudem produtores a:
+* Reduzir o desperdício de água.
+* Otimizar o uso de defensivos agrícolas.
+* Monitorar a saúde do solo e diminuir a pegada de carbono.
+
+## 📂 Estrutura do Projeto
+* `index.html` e `style.css`: Uma página web simples (Landing Page) para apresentar a iniciativa.
+* `calculadora_agro.py`: Um script em Python para calcular a eficiência do uso da água na irrigação.
+
+## 🚀 Como usar
+Faça o clone deste repositório e abra o arquivo `index.html` no seu navegador para ver a página web. Para testar o script, você precisará ter o Python instalado em sua máquina.
+
+```bash
+git clone [https://github.com/SEU_USUARIO/agro-sustentavel.git](https://github.com/SEU_USUARIO/agro-sustentavel.git)
+cd agro-sustentavel
+python calculadora_agro.py
+🤝 Contribuição
+Sinta-se à vontade para abrir Issues ou enviar Pull Requests com novas ideias e melhorias!
+
+
+---
+
+### 2. `index.html`
+Uma página web simples para apresentar o seu projeto visualmente.
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🌾 Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre produção e meio ambiente.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🌍 Por que Sustentabilidade?</h2>
+            <p>Para garantir a alimentação das futuras gerações, precisamos de um agronegócio inteligente. O uso de tecnologia de precisão nos permite produzir mais, utilizando menos recursos naturais e preservando as florestas.</p>
+        </section>
+
+        <section class="card">
+            <h2>💧 Tecnologia Verde na Prática</h2>
+            <ul>
+                <li><strong>Irrigação Inteligente:</strong> Sensores de umidade do solo para regar apenas o necessário.</li>
+                <li><strong>Rotação de Culturas:</strong> Práticas que mantêm o solo rico e evitam a degradação.</li>
+                <li><strong>Energia Limpa:</strong> Uso de painéis solares para alimentar o maquinário agrícola.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de código aberto. Junte-se a nós no GitHub para construir um futuro mais verde!</p>
+    </footer>
+</body>
+</html>
+3. style.css
+O arquivo de estilos para deixar a sua página web com cores que remetem à terra e à natureza.
+
+CSS
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f9f4; /* Fundo verde bem claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 900px;
+}
+
+header {
+    background-color: #2e7d32; /* Verde floresta */
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+    border-bottom: 5px solid #8d6e63; /* Tom de terra */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+main {
+    padding: 2rem 0;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid #66bb6a; /* Verde mais claro */
+}
+
+.card h2 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+.card ul {
+    list-style-position: inside;
+    margin-left: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #3e2723; /* Marrom escuro */
+    color: white;
+    margin-top: 2rem;
+}
+4. calculadora_agro.py
+Um script prático em Python que os usuários do GitHub podem baixar e rodar. Ele simula uma ferramenta de tomada de decisão para economia de água.
+
+Python
+def calcular_eficiencia_irrigacao(volume_agua_litros, producao_kg):
+    """
+    Calcula a eficiência do uso da água na agricultura.
+    Mede quantos litros de água foram gastos para produzir 1 Kg de alimento.
+    """
+    if producao_kg <= 0:
+        return "A produção deve ser maior que zero."
+    
+    litros_por_kg = volume_agua_litros / producao_kg
+    return litros_por_kg
+
+def avaliar_sustentabilidade(litros_por_kg, meta_ideal):
+    """
+    Avalia se o uso de água está dentro da meta sustentável para a cultura.
+    """
+    print(f"\n--- Relatório de Sustentabilidade ---")
+    print(f"Gasto hídrico: {litros_por_kg:.2f} Litros de água por Kg produzido.")
+    
+    if litros_por_kg <= meta_ideal:
+        print("✅ Status: Excelente! O manejo da água está sustentável e otimizado.")
+    else:
+        excesso = litros_por_kg - meta_ideal
+        print(f"⚠️ Status: Alerta! Você está gastando {excesso:.2f}L a mais do que o ideal por Kg.")
+        print("Dica: Considere instalar sensores de umidade no solo para evitar desperdício.")
+    print("-------------------------------------\n")
+
+# --- Testando a ferramenta ---
+print("Bem-vindo à Ferramenta de Eficiência Hídrica - Agro Sustentável")
+
+# Exemplo: Cultivo de Soja (Valores fictícios para o exemplo)
+agua_gasta = 500000  # Meio milhão de litros
+colheita = 1500      # 1500 kg produzidos
+meta_soja = 300      # Meta: gastar no máximo 300L por kg
+
+# Processamento
+eficiencia = calcular_eficiencia_irrigacao(agua_gasta, colheita)
