@@ -1,27 +1,7 @@
 
 # 🌿 Agro Forte, Futuro Sustentável
 
-Bem-vindo ao projeto **Agro Forte, Futuro Sustentável**! Este repositório é dedicado a explorar e desenvolver soluções tecnológicas que promovam o equilíbrio entre a alta produção agrícola e a conservação do meio ambiente.
-
-## 🎯 Nossa Missão
-Acreditamos que o futuro do agronegócio depende da tecnologia sustentável. Nosso objetivo é fornecer ferramentas de código aberto que ajudem produtores a:
-* Reduzir o desperdício de água.
-* Otimizar o uso de defensivos agrícolas.
-* Monitorar a saúde do solo e diminuir a pegada de carbono.
-
-## 📂 Estrutura do Projeto
-* `index.html` e `style.css`: Uma página web simples (Landing Page) para apresentar a iniciativa.
-* `calculadora_agro.py`: Um script em Python para calcular a eficiência do uso da água na irrigação.
-
-## 🚀 Como usar
-Faça o clone deste repositório e abra o arquivo `index.html` no seu navegador para ver a página web. Para testar o script, você precisará ter o Python instalado em sua máquina.
-
-```bash
-git clone [https://github.com/SEU_USUARIO/agro-sustentavel.git](https://github.com/SEU_USUARIO/agro-sustentavel.git)
-cd agro-sustentavel
-python calculadora_agro.py
-🤝 Contribuição
-Sinta-se à vontade para abrir Issues ou enviar Pull Requests com novas ideias e melhorias!
+Bem-vindo ao projeto **Agro Forte, Futuro Sustentável**! Este repositório é dedicado a explorar e desenvolver soluções tecnológicas que promovam o equilíbrio entre a alta produção agrícola e a conservação do meio ambiente
 
 
 ---
